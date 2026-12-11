@@ -1,0 +1,34 @@
+[
+  {"question": "What two variants of RAG does the original paper propose?", "paper_id": "2005.11401", "must_contain": "RAG-Sequence"},
+  {"question": "What does the original RAG model use as its non-parametric memory?", "paper_id": "2005.11401", "must_contain": "Wikipedia"},
+  {"question": "Which pre-trained sequence-to-sequence model acts as the generator in RAG?", "paper_id": "2005.11401", "must_contain": "BART"},
+  {"question": "Which retriever does the original RAG model use to find documents?", "paper_id": "2005.11401", "must_contain": "DPR"},
+  {"question": "Which question generation task is RAG evaluated on besides question answering?", "paper_id": "2005.11401", "must_contain": "Jeopardy"},
+  {"question": "How does RAG combine several retrieved documents into one output distribution?", "paper_id": "2005.11401", "must_contain": "marginal"},
+  {"question": "Can the knowledge in a RAG model be updated without retraining it?", "paper_id": "2005.11401"},
+
+  {"question": "How does Dense Passage Retrieval encode questions and passages?", "paper_id": "2004.04906", "must_contain": "BERT"},
+  {"question": "What similarity function does DPR use to compare a question and a passage?", "paper_id": "2004.04906", "must_contain": "dot product"},
+  {"question": "How are negative examples chosen when training the DPR encoders?", "paper_id": "2004.04906", "must_contain": "in-batch"},
+  {"question": "What training loss does DPR optimize?", "paper_id": "2004.04906", "must_contain": "negative log"},
+  {"question": "How does DPR compare with BM25 for retrieving passages?", "paper_id": "2004.04906", "must_contain": "BM25"},
+  {"question": "Which library does DPR use for fast nearest-neighbor search over passage embeddings?", "paper_id": "2004.04906", "must_contain": "FAISS"},
+  {"question": "Which open-domain question answering datasets is DPR evaluated on?", "paper_id": "2004.04906", "must_contain": "TriviaQA"},
+
+  {"question": "What are reflection tokens in Self-RAG?", "paper_id": "2310.11511", "must_contain": "reflection tokens"},
+  {"question": "What aspects of a generation do Self-RAG's critique tokens judge?", "paper_id": "2310.11511", "must_contain": "support"},
+  {"question": "How does Self-RAG decide when to retrieve?", "paper_id": "2310.11511", "must_contain": "threshold"},
+  {"question": "How is the Self-RAG generator trained to produce reflection tokens?", "paper_id": "2310.11511", "must_contain": "critic"},
+  {"question": "Which base language model sizes does Self-RAG fine-tune?", "paper_id": "2310.11511", "must_contain": "Llama"},
+  {"question": "What decoding method does Self-RAG use to pick among generations from different passages?", "paper_id": "2310.11511", "must_contain": "beam"},
+  {"question": "Which fact verification dataset is Self-RAG evaluated on?", "paper_id": "2310.11511", "must_contain": "PubHealth"},
+
+  {"question": "What are the three paradigms of RAG described in the survey?", "paper_id": "2312.10997", "must_contain": "Modular"},
+  {"question": "What steps make up the naive RAG pipeline?", "paper_id": "2312.10997", "must_contain": "indexing"},
+  {"question": "At which stages of a language model's lifecycle can retrieval be added?", "paper_id": "2312.10997", "must_contain": "inference"},
+  {"question": "Which quality aspects does the survey say should be used to evaluate RAG?", "paper_id": "2312.10997", "must_contain": "faithfulness"},
+  {"question": "How does the survey compare RAG with fine-tuning?", "paper_id": "2312.10997", "must_contain": "fine-tuning"},
+  {"question": "At what levels of granularity can retrieval units be defined?", "paper_id": "2312.10997", "must_contain": "granularity"},
+  {"question": "What is the difference between advanced RAG and naive RAG?", "paper_id": "2312.10997"},
+  {"question": "What challenges does the survey list for RAG systems?", "paper_id": "2312.10997"}
+]

@@ -1,0 +1,9 @@
+langgraph>=0.2
+openai>=1.30
+arxiv>=2.1
+pymupdf>=1.24.3
+requests>=2.31
+rank-bm25>=0.2.2
+numpy>=1.26
+python-dotenv>=1.0
+pytest>=8

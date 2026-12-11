@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What does the original RAG paper use as its non-parametric memory?",
+    "paper_id": "2005.11401",
+    "must_contain": "wikipedia"
+  },
+  {
+    "question": "How many parallel attention heads does the base Transformer use?",
+    "paper_id": "1706.03762",
+    "must_contain": "parallel attention layers"
+  },
+  {
+    "question": "How does dense passage retrieval train its question and passage encoders?",
+    "paper_id": "2004.04906",
+    "must_contain": "in-batch"
+  }
+]
