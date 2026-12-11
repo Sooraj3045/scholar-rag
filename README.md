@@ -3,7 +3,8 @@
 A question answering app for research papers. You point it at a topic (or a list of arXiv IDs), it pulls the papers from arXiv, and you ask questions across them. Every answer cites the paper, section and page it came from, and if the papers don't contain the answer it says so instead of making something up.
 
 I built this to learn how retrieval pipelines behave in practice, so the repo includes an evaluation script that compares retrieval strategies on a hand-written question set.
-
+![Question and answer](docs/demo1.png)
+![Sources with page citations](docs/demo2.png)
 ## How it works
 
 1. **Ingest.** Papers are downloaded from arXiv, parsed with PyMuPDF and split by section heading (the reference list is dropped). Sections are cut into ~220-word chunks with a 40-word overlap. Each chunk keeps its paper, section and page.
