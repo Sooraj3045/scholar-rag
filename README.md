@@ -1,4 +1,5 @@
 # ScholarRAG
+**Live demo:** https://scholar-rag-4bbgnkapex7gbfjhn4ztka.streamlit.app/
 
 A question answering app for research papers. You point it at a topic (or a list of arXiv IDs), it pulls the papers from arXiv, and you ask questions across them. Every answer cites the paper, section and page it came from, and if the papers don't contain the answer it says so instead of making something up.
 
