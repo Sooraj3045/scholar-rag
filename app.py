@@ -8,6 +8,15 @@ st.title("ScholarRAG")
 st.caption("Ask questions across arXiv papers. Answers cite the paper, section and page.")
 
 store, _ = get_runtime()
+DEMO_IDS = "2005.11401, 2004.04906, 2310.11511, 2312.10997"
+if not store.chunks:
+    with st.spinner("First start: downloading and indexing 4 demo papers (about a minute)..."):
+        try:
+            add_from_arxiv(store, DEMO_IDS)
+        except Exception as e:
+            st.error(f"Could not fetch the demo papers: {e}")
+            st.stop()
+    st.rerun()
 
 with st.sidebar:
     st.header("Papers")
@@ -51,6 +60,11 @@ for m in st.session_state.messages:
         st.markdown(m["content"])
         show_sources(m.get("sources"))
 
+MAX_QUESTIONS = 15
+asked = sum(1 for m in st.session_state.messages if m["role"] == "user")
+if asked >= MAX_QUESTIONS:
+    st.warning("Demo limit reached for this session. Click Clear chat to continue.")
+    st.stop()
 question = st.chat_input("Ask about the indexed papers")
 if question:
     history = [{"role": m["role"], "content": m["content"]} for m in st.session_state.messages[-6:]]

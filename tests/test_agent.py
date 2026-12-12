@@ -21,6 +21,8 @@ def setup(tmp_path, monkeypatch):
     monkeypatch.setattr(agent, "get_runtime", lambda: (store, retriever))
     monkeypatch.setattr(agent, "chat", lambda messages, **kw: "an answer [1]")
     monkeypatch.setattr(agent, "add_from_arxiv", fake_fetch)
+    # the fake reranker's scores assume a threshold of 0, so don't depend on .env
+    monkeypatch.setattr(agent.config, "MIN_RERANK_SCORE", 0.0)
     agent.graph.cache_clear()
     return calls
 
