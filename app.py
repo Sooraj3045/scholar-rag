@@ -36,7 +36,7 @@ with st.sidebar:
         options=list(papers),
         format_func=lambda pid: f"{papers[pid][:55]} ({pid})",
     )
-    allow_fetch = st.checkbox("Fetch new papers if the index can't answer", value=True)
+    allow_fetch = st.checkbox("Fetch new papers if the index can't answer", value=False)
     st.caption(f"{len(papers)} paper(s), {len(store.chunks)} chunks indexed")
     if st.button("Clear chat"):
         st.session_state.messages = []
